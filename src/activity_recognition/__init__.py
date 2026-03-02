@@ -1,0 +1,2 @@
+"""Activity recognition classification package."""
+
