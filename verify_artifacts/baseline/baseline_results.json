@@ -1,0 +1,60 @@
+{
+  "results": [
+    {
+      "model": "Model1_Baseline",
+      "scaler": "MinMax",
+      "train_acc": 0.9583333134651184,
+      "val_acc": 0.9498725533485413,
+      "test_acc": 0.9442555904388428,
+      "epochs_ran": 5
+    },
+    {
+      "model": "Model1_Baseline",
+      "scaler": "Standard",
+      "train_acc": 0.9849064350128174,
+      "val_acc": 0.9787595868110657,
+      "test_acc": 0.9646499156951904,
+      "epochs_ran": 5
+    },
+    {
+      "model": "Model2_Deep",
+      "scaler": "Standard",
+      "train_acc": 0.9872449040412903,
+      "val_acc": 0.9813084006309509,
+      "test_acc": 0.9660094976425171,
+      "epochs_ran": 5
+    },
+    {
+      "model": "Model3_Dropout",
+      "scaler": "Standard",
+      "train_acc": 0.9753401279449463,
+      "val_acc": 0.9728122353553772,
+      "test_acc": 0.9585316181182861,
+      "epochs_ran": 5
+    },
+    {
+      "model": "Model4_Optimized",
+      "scaler": "Standard",
+      "train_acc": 0.9689626097679138,
+      "val_acc": 0.9617671966552734,
+      "test_acc": 0.9530931115150452,
+      "epochs_ran": 5
+    }
+  ],
+  "best": {
+    "model": "Model2_Deep",
+    "scaler": "Standard",
+    "train_acc": 0.9872449040412903,
+    "val_acc": 0.9813084006309509,
+    "test_acc": 0.9660094976425171,
+    "epochs_ran": 5
+  },
+  "classes": [
+    "LAYING",
+    "SITTING",
+    "STANDING",
+    "WALKING",
+    "WALKING_DOWNSTAIRS",
+    "WALKING_UPSTAIRS"
+  ]
+}

@@ -1,0 +1,112 @@
+{
+  "stage1": {
+    "accuracy": 0.9991503823279524,
+    "report": "              precision    recall  f1-score   support\n\n           0       1.00      1.00      1.00       657\n           1       1.00      1.00      1.00       520\n\n    accuracy                           1.00      1177\n   macro avg       1.00      1.00      1.00      1177\nweighted avg       1.00      1.00      1.00      1177\n",
+    "confusion": [
+      [
+        657,
+        0
+      ],
+      [
+        1,
+        519
+      ]
+    ]
+  },
+  "static_stage": {
+    "accuracy": 0.9752704791344667,
+    "report": "              precision    recall  f1-score   support\n\n           0       1.00      1.00      1.00       221\n           1       0.96      0.97      0.96       205\n           2       0.97      0.96      0.96       221\n\n    accuracy                           0.98       647\n   macro avg       0.97      0.98      0.97       647\nweighted avg       0.98      0.98      0.98       647\n",
+    "confusion": [
+      [
+        221,
+        0,
+        0
+      ],
+      [
+        0,
+        198,
+        7
+      ],
+      [
+        0,
+        9,
+        212
+      ]
+    ]
+  },
+  "dynamic_stage": {
+    "accuracy": 1.0,
+    "report": "              precision    recall  f1-score   support\n\n           0       1.00      1.00      1.00       196\n           1       1.00      1.00      1.00       163\n           2       1.00      1.00      1.00       171\n\n    accuracy                           1.00       530\n   macro avg       1.00      1.00      1.00       530\nweighted avg       1.00      1.00      1.00       530\n",
+    "confusion": [
+      [
+        196,
+        0,
+        0
+      ],
+      [
+        0,
+        163,
+        0
+      ],
+      [
+        0,
+        0,
+        171
+      ]
+    ]
+  },
+  "pipeline": {
+    "accuracy": 0.972807613868117,
+    "report": "                    precision    recall  f1-score   support\n\n            LAYING       1.00      1.00      1.00       292\n           SITTING       0.96      0.93      0.94       254\n          STANDING       0.93      0.97      0.95       287\n           WALKING       0.97      1.00      0.98       228\nWALKING_DOWNSTAIRS       0.98      0.99      0.99       195\n  WALKING_UPSTAIRS       0.99      0.96      0.97       215\n\n          accuracy                           0.97      1471\n         macro avg       0.97      0.97      0.97      1471\n      weighted avg       0.97      0.97      0.97      1471\n",
+    "confusion": [
+      [
+        292,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        235,
+        19,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        9,
+        278,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        227,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        0,
+        1,
+        193,
+        1
+      ],
+      [
+        0,
+        0,
+        1,
+        5,
+        3,
+        206
+      ]
+    ]
+  }
+}
